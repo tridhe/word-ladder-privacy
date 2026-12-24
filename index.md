@@ -1,6 +1,6 @@
 # Privacy policy for Word Ladder
 
-Last updated: 21 December 2026
+Last updated: 24 December 2026
 
 ## In short
 
@@ -8,7 +8,7 @@ Last updated: 21 December 2026
 - Your progress is saved on your phone only.
 - If you say yes when the game asks, it reports how you play, without your name, to help improve the game. If you say no, it reports nothing.
 - You can change that answer at any time in Settings.
-- The game shows no ads and takes no payments.
+- This version has no ads or in-app purchases. You earn coins and power-ups by playing.
 
 ## Who is responsible
 
@@ -40,15 +40,15 @@ The first time the game opens it asks whether you want to share how you play. No
 
 - when the game is opened and closed, and which pages you open;
 - each level and daily ladder you start, win, run out of time on, or leave: the level number, the time it took, your steps against the shortest route, your stars, and the power-ups you used;
-- coins and rewards you receive or spend inside the game, and which items you take in the shop;
-- whether the daily reminder is on;
+- coins and rewards you earn or spend in the game;
+- whether the daily reminder is on, and when you open the game by tapping a reminder;
 - details of your device: its type, make and model, the version of its operating system, the version of the game, your language, your time zone and your screen size;
 - a random id made up for your copy of the game, so that reports from the same phone can be told apart from others;
 - your rough location (country and city), worked out from your internet address when a report arrives. The internet address itself is not kept.
 
 **What is never collected**
 
-Your name, email address, phone number, contacts, photos, exact location, or any advertising id. The game has no accounts, so play data is not tied to who you are.
+Your name, email address, phone number, contacts, photos or exact location. The game has no accounts, so play data is not tied to who you are. Play data contains no advertising id.
 
 **Why**
 
@@ -69,10 +69,6 @@ One year. It is deleted in monthly rounds, so a report can remain for up to abou
 **Changing your mind**
 
 Open Settings in the game and turn off "Share play data". From that moment the game reports nothing. You can turn it on again the same way.
-
-## Ads and payments
-
-The game does not show ads and does not take payments. This policy will be updated before either is added.
 
 ## Children
 
