@@ -6,9 +6,9 @@ Last updated: 24 December 2026
 
 - The game works without an account. It never asks for your name, email or contacts.
 - Your progress is saved on your phone only.
-- If you say yes when the game asks, it reports how you play, without your name, to help improve the game. If you say no, it reports nothing.
+- If you say yes when the game asks, it reports how you play, without your name, to help improve the game. If you say no, it sends no play reports.
 - You can change that answer at any time in Settings.
-- This version has no ads or in-app purchases. You earn coins and power-ups by playing.
+- This version has no ads. You can earn coins and power-ups by playing or buy them in the Shop. Purchases are optional.
 
 ## Who is responsible
 
@@ -40,7 +40,7 @@ The first time the game opens it asks whether you want to share how you play. No
 
 - when the game is opened and closed, and which pages you open;
 - each level and daily ladder you start, win, run out of time on, or leave: the level number, the time it took, your steps against the shortest route, your stars, and the power-ups you used;
-- coins and rewards you earn or spend in the game;
+- coins and rewards you earn or spend, and any Shop items you buy, including the product, its listed price and where in the game you bought it;
 - whether the daily reminder is on, and when you open the game by tapping a reminder;
 - details of your device: its type, make and model, the version of its operating system, the version of the game, your language, your time zone and your screen size;
 - a random id made up for your copy of the game, so that reports from the same phone can be told apart from others;
@@ -68,7 +68,17 @@ One year. It is deleted in monthly rounds, so a report can remain for up to abou
 
 **Changing your mind**
 
-Open Settings in the game and turn off "Share play data". From that moment the game reports nothing. You can turn it on again the same way.
+Open Settings in the game and turn off "Share play data". This stops play reports. It does not affect purchase processing. You can turn it on again the same way.
+
+## Shop and purchases
+
+When purchases are available, the App Store or Google Play handles payment. Word Ladder never sees your payment card or bank details.
+
+The game uses RevenueCat to load products, check payments and deliver items. When the game starts with purchases enabled, RevenueCat receives a randomly generated customer ID, technical information about the device and app, and your IP address, which it uses to determine your country. For purchases it also processes the product, price, currency, time and store transaction ID. This is separate from optional play reports.
+
+The game saves transaction IDs on your device to avoid delivering the same purchase twice. Coins and power-ups are saved locally. Deleting the app can remove them.
+
+[RevenueCat's privacy policy](https://www.revenuecat.com/privacy/) explains how RevenueCat handles personal data. Contact us at the address above if you need help with a purchase.
 
 ## Children
 
